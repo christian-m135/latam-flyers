@@ -1,8 +1,9 @@
 {
  "looks": {
-  "key-account-manager-software": 0
+  "key-account-manager-software": 0,
+  "customer-service-french": 1
  },
- "next_look": 1,
- "last": "woman",
- "pose": 1
+ "next_look": 2,
+ "last": "man",
+ "pose": 2
 }
