@@ -1,9 +1,10 @@
 {
  "looks": {
   "key-account-manager-software": 0,
-  "customer-service-french": 1
+  "customer-service-french": 1,
+  "marketing-project-coordinator": 2
  },
- "next_look": 2,
- "last": "man",
- "pose": 2
+ "next_look": 3,
+ "last": "woman",
+ "pose": 3
 }
