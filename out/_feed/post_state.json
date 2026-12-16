@@ -3,9 +3,10 @@
   "key-account-manager-software": 0,
   "customer-service-french": 1,
   "marketing-project-coordinator": 2,
-  "procurement-specialist": 3
+  "procurement-specialist": 3,
+  "graphic-digital-designer": 4
  },
- "next_look": 4,
- "last": "man",
- "pose": 4
+ "next_look": 5,
+ "last": "woman",
+ "pose": 5
 }
